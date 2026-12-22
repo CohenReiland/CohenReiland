@@ -1,70 +1,50 @@
 <h1 align="center">Cohen Reiland</h1>
 
-## 👨‍💻 About Me
+<p align="center">Computer Science Senior at NDSU | Software Engineer, Back-End Focus</p>
 
-I'm a third-year Computer Science student at North Dakota State University, minoring in AI. I like building software that solves real problems, mostly on the web development side, and I've been digging into AI applications too.
+## About Me
 
-## 💼 Work Experience
+I'm a Computer Science senior at North Dakota State University with a minor in AI, graduating in May 2027. Most of my work has been in web development, and I'm looking for a full-time software engineering role with a back-end focus after graduation.
 
-**Software Engineering Intern** — NDDOT Support Center (DOTSC & UGPTI) · _March 2026 – Present_
+Outside of software, I run. I finished my first marathon in 2026, and running often finds its way into what I build.
 
-I build administrative and report generation features for a live traffic analysis web app, using C#, ASP.NET, and SQL Server. Engineers and staff across 12 cities use it.
+## Work Experience
 
-## 🔨 What I'm Up To
+**Software Engineering Intern**, NDDOT Support Center (DOTSC & UGPTI)  
+_March 2026 – December 2026_
 
-- 💼 Interning as a Software Engineer at the NDDOT Support Center
-- 🎓 Studying Computer Science with an AI minor at NDSU
-- 👨‍💻 Researching / Working on the Next Project
+- Built admin pages and report features for a live traffic analysis web app, using C#, ASP.NET, and SQL Server. Engineers and staff across 12 agencies use it.
+- Developed 3 types of reports that let traffic engineers and city staff sort and export data for 40+ intersections.
+- Cut the Volume report's generation time by more than 95% by batching SQL calls and caching lookups.
 
-## 📚 Currently Learning
+## Currently Learning
 
-![API Fundamentals](https://img.shields.io/badge/API_Fundamentals-6BA539.svg?style=for-the-badge&logo=swagger&logoColor=white)
-![Azure Databricks](https://img.shields.io/badge/Azure_Databricks-FF3621.svg?style=for-the-badge&logo=databricks&logoColor=white)
-![Project Architecture](https://img.shields.io/badge/Project_Architecture-2C3E50.svg?style=for-the-badge&logo=blueprint&logoColor=white)
+- **Docker:** packaging and running my next project in containers
+- **Data structures and algorithms:** working through the NeetCode roadmap in Python
 
-## 📌 Featured Projects
+## Featured Projects
 
-- **[personal-finance-website](https://github.com/CohenReiland/personal-finance-website)** — A personal finance tracker built with Angular and Firebase. It tracks transactions, budgets, subscriptions, and loans, all from one dashboard.
-- **[degree-risk-analyzer](https://github.com/CohenReiland/degree-risk-analyzer)** — Reads a course catalog, builds the prerequisite graph, and tells you which courses you can't afford to fail. I built it for the Stellic Pathfinders Challenge 2026.
-- **[personal-portfolio](https://github.com/CohenReiland/personal-portfolio)** — My portfolio site, built with Next.js, React, and TypeScript. It has a dark/light theme toggle, pulls live running stats from the Strava API, and has a few custom animated components.
-- **[Fargo-Spa-Wellness-Application](https://github.com/CohenReiland/Fargo-Spa-Wellness-Application)** — A spa management app with appointment booking, staff scheduling, and role-based access control.
+| Project | About |
+|---|---|
+| **[Track & Field Weather Analytics](https://github.com/CohenReiland/track-field-weather-analytics)** | Data pipeline and report on how weather affects professional track and field results. |
+| **[Straight Rows Hackathon](https://github.com/CohenReiland/straight-rows-hackathon)** | Hackathon project that finds and explains problems in tractor location data. |
+| **[Personal Finance Website](https://github.com/CohenReiland/personal-finance-website)** ([demo](https://cohenreiland.github.io/personal-finance-website)) | Web app for tracking transactions, budgets, subscriptions, and loans. |
+| **[Personal Portfolio](https://github.com/CohenReiland/personal-portfolio)** ([demo](https://cohen-reiland.vercel.app/)) | My portfolio site, built around an interactive Garmin-style watch. |
+| **[Critical Path](https://github.com/CohenReiland/degree-risk-analyzer)** ([demo](https://degree-risk-analyzer.vercel.app)) | Web app that shows which courses in a degree you can't afford to fail. |
+| **[Fargo Spa & Wellness](https://github.com/CohenReiland/Fargo-Spa-Wellness-Application)** | Spa management app for booking appointments and scheduling staff. |
 
-## 🏃‍♂️ Beyond the Code
+## Connect with Me
 
-Outside of coding, I run. I finished my first marathon this year and I'm at close to 500 miles for the year so far. I try to bring the same mindset to running as I do to coding, steady progress and focused practice.
+<p align="center"><a href="mailto:cohen200521@gmail.com">cohen200521@gmail.com</a> | <a href="https://www.linkedin.com/in/cohen-reiland/">LinkedIn</a> | <a href="https://cohen-reiland.vercel.app/">Portfolio</a></p>
 
-![Marathon Finisher](https://img.shields.io/badge/Marathon-Finished-important?style=for-the-badge)
-![2026 Miles Run](https://img.shields.io/badge/2026_Miles_Run-~500-blueviolet?style=for-the-badge)
+## Tech Stack
 
-## 🌐 Connect with Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/cohen-reiland/)
-
-## 💻 Tech Stack
-
-**Languages:**  
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![SQL](https://img.shields.io/badge/sql-%2307405e.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![HTML5](https://img.shields.io/badge/html-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)
-
-**Frameworks & Libraries:**  
-![Next.js](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET_Core-%235C2D91.svg?style=for-the-badge&logo=.net&logoColor=white)
-![Blazor](https://img.shields.io/badge/blazor-%235C2D91.svg?style=for-the-badge&logo=blazor&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![NUnit](https://img.shields.io/badge/NUnit-2E9E2E.svg?style=for-the-badge&logo=nunit&logoColor=white)
-
-**Tools & Platforms:**  
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![Firebase](https://img.shields.io/badge/firebase-%23FFCA28.svg?style=for-the-badge&logo=firebase&logoColor=black)
+<table>
+<tr><td rowspan="2"><b>Languages</b></td><td nowrap width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" height="18" alt="C#">&nbsp;C#</td><td nowrap width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" height="18" alt="Java">&nbsp;Java</td><td nowrap width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="18" alt="Python">&nbsp;Python</td><td nowrap width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" height="18" alt="TypeScript">&nbsp;TypeScript</td></tr>
+<tr><td nowrap width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="18" alt="JavaScript">&nbsp;JavaScript</td><td nowrap width="150">SQL</td><td nowrap width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" height="18" alt="HTML">&nbsp;HTML</td><td nowrap width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height="18" alt="CSS">&nbsp;CSS</td></tr>
+<tr><td rowspan="2"><b>Frameworks</b></td><td nowrap width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dotnetcore/dotnetcore-original.svg" height="18" alt="ASP.NET Core">&nbsp;ASP.NET&nbsp;Core</td><td nowrap width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/blazor/blazor-original.svg" height="18" alt="Blazor">&nbsp;Blazor</td><td nowrap width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg" height="18" alt="Angular">&nbsp;Angular</td><td nowrap width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" height="18" alt="React">&nbsp;React</td></tr>
+<tr><td nowrap width="150"><img src="https://cdn.simpleicons.org/nextdotjs/000000/ffffff" height="18" alt="Next.js">&nbsp;Next.js</td><td nowrap width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" height="18" alt="Tailwind CSS">&nbsp;Tailwind&nbsp;CSS</td><td nowrap width="150">NUnit</td><td></td></tr>
+<tr><td rowspan="2"><b>Data</b></td><td nowrap width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" height="18" alt="SQL Server">&nbsp;SQL&nbsp;Server</td><td nowrap width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="18" alt="PostgreSQL">&nbsp;PostgreSQL</td><td nowrap width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" height="18" alt="Firebase">&nbsp;Firebase</td><td nowrap width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachespark/apachespark-original.svg" height="18" alt="PySpark">&nbsp;PySpark</td></tr>
+<tr><td nowrap width="150"><img src="https://cdn.simpleicons.org/pandas/150458/ffffff" height="18" alt="pandas">&nbsp;pandas</td><td nowrap width="150"><img src="https://cdn.simpleicons.org/databricks/FF3621" height="18" alt="Databricks">&nbsp;Databricks</td><td nowrap width="150">Power&nbsp;BI</td><td></td></tr>
+<tr><td rowspan="1"><b>Tools</b></td><td nowrap width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" height="18" alt="Git">&nbsp;Git</td><td nowrap width="150"><img src="https://cdn.simpleicons.org/github/181717/ffffff" height="18" alt="GitHub">&nbsp;GitHub</td><td nowrap width="150"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" height="18" alt="Azure">&nbsp;Azure</td><td nowrap width="150"><img src="https://cdn.simpleicons.org/vercel/000000/ffffff" height="18" alt="Vercel">&nbsp;Vercel</td></tr>
+</table>
