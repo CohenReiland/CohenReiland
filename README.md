@@ -35,7 +35,7 @@ _March 2026 – December 2026_
 
 ## Connect with Me
 
-[Portfolio](https://cohen-reiland.vercel.app/) | [LinkedIn](https://www.linkedin.com/in/cohen-reiland/) | [cohen200521@gmail.com](mailto:cohen200521@gmail.com)
+<p align="center"><a href="mailto:cohen200521@gmail.com">cohen200521@gmail.com</a> | <a href="https://www.linkedin.com/in/cohen-reiland/">LinkedIn</a> | <a href="https://cohen-reiland.vercel.app/">Portfolio</a></p>
 
 ## Tech Stack
 
